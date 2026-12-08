@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/contactform.css">
+    <linK rel="icon" href="media/logoOfDeathThatKills2.png">
+    <title>Kusari</title>
+    <meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul id="navbar">
+                <li class="navelement"><a class="logo" href="index.html"><img src="media/logoOfDeathThatKills.png"
+                            alt="Logo of Kusari" height="50"></a></li>
+                <li class="navelement"><a class="navbutton" href="aboutus.html">About Us</a></li>
+                <li class="navelement"><a class="navbutton" href="disclaimer.html">Legal Disclaimer</a></li>
+                <li class="navelement"><a class="navbutton" href="products.html">Products</a></li>
+                <li class="navelement"><a class="navbutton" href="formations.html">Formations</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact us</h1>
+        <form id="contactus" name="contactus" action="contactedus.html" method="GET">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" name="fname">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+            <label for="number">Phone number</label>
+            <input type="text" id="number" name="number">
+
+            <label for="reason">Reason for contacting</label>
+            <select name="reason" id="reason">
+                <option>--Select a reason--</option>
+                <option value="question">Question</option>
+                <option value="comment">Comment</option>
+                <option value="concern">Concern</option>
+                <option value="controversy">Controversy</option>
+                <option value="commentary">Commentary</option>
+            </select>
+
+            <fieldset>
+                <legend>Select all that apply</legend>
+                <input type="checkbox" id="x2sf" name="x2sf" value="ohno">
+                <label for="x2sf">Received a delivery during a class X2 or higher solar flare</label><br>
+                <input type="checkbox" id="bcbr" name="bcbr" value="ohno">
+                <label for="bcbr">Bought a product from the Clentam series before July 3 2017</label><br>
+                <input type="checkbox" id="sto" name="sto" value="ohno">
+                <label for="sto">Secret Third Option</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Select your formation level</legend>
+                <input type="radio" id="unformed" name="formation_level" value="0">
+                <label for="unformed">No Formation</label>
+                <input type="radio" id="novice" name="formation_level" value="1">
+                <label for="novice">Novice</label>
+                <input type="radio" id="intermediate" name="formation_level" value="2">
+                <label for="intermediate">Intermediate</label>
+                <input type="radio" id="expert" name="formation_level" value="3">
+                <label for="expert">Expert</label>
+            </fieldset>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" cols="70"></textarea>
+
+            <input type="submit" value="Submit">
+        </form>
+    </main>
+    <footer>
+        <nav>
+            <ul>
+                <li class="navelement"><a class="navbutton" href="aboutus.html">About Us</a></li>
+                <li class="navelement"><a class="navbutton" href="disclaimer.html">Legal Disclaimer</a></li>
+                <li class="navelement"><a class="navbutton" href="products.html">Products</a></li>
+                <li class="navelement"><a class="navbutton" href="formations.html">Formations</a></li>
+            </ul>
+        </nav>
+        <div class="sources">
+            <p>Kusari logos by Cédric Ladouceur</p>
+            <p>Clentam image by Cédric Ladouceur</p>
+            <p>Corpseyarn image by Cédric Ladouceur</p>
+            <p>Novice formation logo by Cédric Ladouceur and the ancient chinese</p>
+            <p>Intermediate formation logo by Cédric Ladouceur and the ancient chinese</p>
+            <p>Expert formation logo by Cédric Ladouceur and the ancient chinese</p>
+            <p>Anonymous profile icon by Cédric Ladouceur</p>
+            <p>Walterius Whutherford photo taken by Cédric Ladouceur</p>
+            <p>Wilba Willowson photo taken by Cédric Ladouceur</p>
+            <p>Wilson Williamson photo taken by Cédric Ladouceur</p>
+            <p>Review video taken and edited by Cédric Ladouceur</p>
+            <p>Industrial Control Room image (used in video) by Pexels - <a class="external" target="_blank"
+                    href="https://pixabay.com/photos/controls-indoors-room-computer-1853330/">pixabay</a></p>
+            <p>Shipping cardboard box image (used in video) by ha11ok - <a class="external" target="_blank"
+                    href="https://pixabay.com/photos/space-wood-deliver-logistics-4967335/">pixabay</a></p>
+            <p>Scientist in chemistry laboratory image (used in video) by jarmoluk - <a class="external" target="_blank"
+                    href="https://pixabay.com/photos/chemist-laboratory-analysis-2815640/">pixabay</a></p>
+            <p>External link icons by Cédric Ladouceur</p>
+        </div>
+    </footer>
+</body>

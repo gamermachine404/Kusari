@@ -1,0 +1,47 @@
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: baseline;
+
+    margin: 10px;
+    padding: 10px;
+    border: var(--regularBorder);
+    box-shadow: var(--regularBorderShadow);
+
+    input,
+    select {
+        max-inline-size: fit-content;
+    }
+
+    input[type="submit"] {
+        justify-self: center;
+        block-size: 30px;
+        margin-block-start: 3px;
+    }
+}
+
+@media (width > 768px) {
+    form {
+        grid-template-columns: 200px 1fr;
+        gap: 3px;
+
+        input[type="submit"] {
+            justify-self: auto;
+            block-size: auto;
+            margin-block-start: 0;
+        }
+
+        label:not(fieldset > label) {
+            &::after {
+                content: ":";
+            }
+
+            justify-self: end;
+        }
+    }
+
+    fieldset {
+        grid-column-start: 2;
+    }
+
+}
