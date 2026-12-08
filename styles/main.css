@@ -389,7 +389,7 @@ video {
 
 .sources {
     text-align: center;
-    line-height: 6px;
+    line-height: 13px;
 
     a[target="_blank"] {
         background-image: url("../media/externallight.png");
